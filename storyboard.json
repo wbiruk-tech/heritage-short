@@ -1,0 +1,132 @@
+{
+  "project_title": "Morning Steps to the Market",
+  "language": "am",
+  "subtitle_language": "en",
+  "target_audience": "Ethiopian family members and diaspora relatives who cherish everyday family heritage",
+  "intended_emotion": "Warm nostalgia, quiet pride, and gratitude for everyday resilience",
+  "style_block": "Warm editorial illustration, soft golden morning sunlight, earthy ochre and terracotta palette, gentle film grain, centered subject framing",
+  "character_reference": {
+    "id": "char_grandmother",
+    "description": "Elderly Ethiopian woman with silver-white hair wrapped in a clean white cotton netela shawl, warm kind eyes, woven basket",
+    "image_path": "assets/references/grandmother_ref.png"
+  },
+  "music_plan": {
+    "selected_candidate": "candidate_01",
+    "caption": "Gentle instrumental krar and warm acoustic strings, calm unhurried heritage score, no vocals",
+    "tempo_bpm": 72,
+    "duck_db": -16.0
+  },
+  "ai_disclosure_text": "Made with AI - Storyboard, visuals, narration, and score assisted by AI tools; assembled with FFmpeg.",
+  "shots": [
+    {
+      "id": "shot_01",
+      "duration_sec": 7,
+      "purpose": "Establish dawn atmosphere and set the quiet beginning of the story",
+      "image_prompt": "Wide establishing shot of a highland Ethiopian town street at early dawn, soft mist over hills, warm sunrise light, hand-painted heritage look",
+      "motion_prompt": "Slow gentle push-in with soft morning mist drifting across the street",
+      "narration_source": "ገና ንጋት ሳይነጋ፣ የጠዋቱ ንፋስ ቀዝቃዛ ሆኖ ይነፍስ ነበር።",
+      "narration_en": "Before full daylight broke, the cool morning breeze moved quietly through town.",
+      "seed": 101,
+      "music_cue": "Soft opening strings enter gently"
+    },
+    {
+      "id": "shot_02",
+      "duration_sec": 7,
+      "purpose": "Introduce the main character calmly and establish visual continuity",
+      "image_prompt": "Medium shot of an elderly Ethiopian woman with silver hair in a white netela shawl stepping out of a courtyard gate at dawn, holding a woven basket, centered framing, soft golden morning light",
+      "motion_prompt": "Very slow camera pan right while she takes two unhurried steps forward",
+      "narration_source": "አያቴ በጸጥታ ተነስታ፣ የገበያ ቅርጫቷን ይዛ ወደ መንገድ ትወጣ ነበር።",
+      "narration_en": "My grandmother rose quietly, took her market basket, and stepped onto the path.",
+      "seed": 102,
+      "music_cue": "Warm low accompaniment holds steady"
+    },
+    {
+      "id": "shot_03",
+      "duration_sec": 7,
+      "purpose": "Show care and preparation before the walk begins",
+      "image_prompt": "Close-up of weathered hands folding a soft white cotton netela over shoulders in warm morning light, centered composition",
+      "motion_prompt": "Subtle slow zoom in with soft golden light shifting across the cloth",
+      "narration_source": "ነጠላዋን በትክክል አስተካክላ፣ እያንዳንዱን እርምጃ በጥንቃቄ ትጀምራለች።",
+      "narration_en": "Adjusting her shawl with care, she began every journey with steady grace.",
+      "seed": 103,
+      "music_cue": "Gentle plucked motif under voice"
+    },
+    {
+      "id": "shot_04",
+      "duration_sec": 8,
+      "purpose": "Convey movement and rhythm along the walk",
+      "image_prompt": "Medium-wide shot of an elderly Ethiopian woman in a white netela walking along a stone-lined path with green shrubs and distant houses in morning light, centered",
+      "motion_prompt": "Smooth slow tracking motion following her steady walk along the path",
+      "narration_source": "በመንገድ ላይ ስትራመድ፣ ጊዜ ሳይቸኩል ቀኑ አብሮ ይከፈታል።",
+      "narration_en": "As she walked the path, time moved without rush as the day opened up.",
+      "seed": 104,
+      "music_cue": "Steady unhurried rhythm continues"
+    },
+    {
+      "id": "shot_05",
+      "duration_sec": 7,
+      "purpose": "Bring in sensory details of community and trade",
+      "image_prompt": "Medium shot of colorful woven baskets, spices, and market stalls awakening in warm morning sunlight, earthy tones, centered composition",
+      "motion_prompt": "Slow gentle pan across the market goods with soft sunlight rays",
+      "narration_source": "የገበያው ስፍራ ቀስ በቀስ በድምጽና በቀለም ይሞላል።",
+      "narration_en": "The market square slowly filled with warm voices and natural colors.",
+      "seed": 105,
+      "music_cue": "Soft harmonic swell, ducked under speech"
+    },
+    {
+      "id": "shot_06",
+      "duration_sec": 7,
+      "purpose": "Show human connection and mutual respect",
+      "image_prompt": "Medium shot of an elderly Ethiopian woman in a white netela speaking warmly with a neighbor near a market stall in morning light, centered",
+      "motion_prompt": "Gentle slow zoom in with subtle natural head nod and warm light",
+      "narration_source": "ከሰላምታ ጀምሮ መከባበር የዕለቱ መሠረት ነበር።",
+      "narration_en": "Greetings and mutual respect formed the foundation of every morning.",
+      "seed": 106,
+      "music_cue": "Warm strings stay low behind narration"
+    },
+    {
+      "id": "shot_07",
+      "duration_sec": 7,
+      "purpose": "Highlight a quiet detail that anchors memory",
+      "image_prompt": "Close-up of a woven straw basket holding fresh produce and grains in warm golden sunlight, soft background blur, centered",
+      "motion_prompt": "Slow gentle tilt and subtle zoom on the woven basket texture",
+      "narration_source": "በቅርጫቱ ውስጥ ያለው ነገር ሁሉ የቤተሰብን ልፋት ያስታውሳል።",
+      "narration_en": "Everything inside the basket carried memories of family effort and care.",
+      "seed": 107,
+      "music_cue": "Quiet reflective note"
+    },
+    {
+      "id": "shot_08",
+      "duration_sec": 8,
+      "purpose": "Capture emotional expression and lived wisdom",
+      "image_prompt": "Medium close-up of an elderly Ethiopian woman with silver hair and a white netela smiling gently in warm morning sun, centered portrait framing",
+      "motion_prompt": "Very slow push-in with warm golden light on her face",
+      "narration_source": "በፈገግታዋ ውስጥ ትዕግስት፣ ልምድ እና ጥልቅ አስተዋይነት ይነበባል።",
+      "narration_en": "In her quiet smile lived patience, experience, and deep wisdom.",
+      "seed": 108,
+      "music_cue": "Emotional warmth rises gently"
+    },
+    {
+      "id": "shot_09",
+      "duration_sec": 7,
+      "purpose": "Bridge past memory to present-day family meaning",
+      "image_prompt": "Wide-medium shot of an elderly Ethiopian woman in a white netela walking back up a sunlit path toward home as morning light brightens, centered",
+      "motion_prompt": "Slow pull-back as warm sunlight illuminates the path",
+      "narration_source": "ዛሬም ያ መንገድ ለትውልድ የሚተላለፍ ትውስታ ሆኖ ይቀጥላል።",
+      "narration_en": "Even today, that path remains a living memory passed down to family.",
+      "seed": 109,
+      "music_cue": "Returning theme cue, softly ducked"
+    },
+    {
+      "id": "shot_10",
+      "duration_sec": 7,
+      "purpose": "Bring the narrative to a calm, resonant close",
+      "image_prompt": "Wide shot of a sunlit highland path and distant hills under a calm sky in warm morning light, peaceful heritage atmosphere",
+      "motion_prompt": "Slow fade-ready drift across the sunlit landscape",
+      "narration_source": "ታሪካችን በእያንዳንዱ ትውስታ ውስጥ ይኖራል።",
+      "narration_en": "Our heritage lives on in every story we remember and share.",
+      "seed": 110,
+      "music_cue": "Gentle cadence resolving cleanly"
+    }
+  ]
+}
